@@ -25,24 +25,22 @@ public class EstruturaRepeticao {
             System.out.println(num + " X " + tabuada + " = " + resultado);
             tabuada++;
         }
-        System.out.println("Digite 1 para continuar e 2 para sair");
-        decisao = scanner.nextInt();
-        scanner.nextLine();
-        while (decisao == 1){
-            System.out.println("Escreva alguma coisa: ");
-            escrita = scanner.nextLine();
-            System.out.println(escrita);
+
+
+        do {
             System.out.println("Digite 1 para continuar e 2 para sair");
             decisao = scanner.nextInt();
             scanner.nextLine();
-
-            if  (decisao == 2){
-                break;
+            if (decisao == 1) {
+                System.out.println("Escreva alguma coisa: ");
+                escrita = scanner.nextLine();
+                System.out.println(escrita);
+            }else if (decisao == 2) {
+                System.out.println("Obrigado por utilizar o nosso sistema, espero que tenha gostado.");
             }else {
-                System.out.println("Opçao invalida!");
+                System.out.println("Opção inválida!");
             }
-        }
-
-
+        }while (decisao != 2);
+        scanner.close();
     }
 }
